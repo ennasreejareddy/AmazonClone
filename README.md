@@ -1,40 +1,39 @@
-# Amazon Clone 🛒
+# 🛒 Amazon Clone
 
-A front-end clone of the Amazon homepage built using **HTML and CSS**. This project recreates the look and layout of an Amazon-style shopping website, including a navigation bar, search section, hero banner, product category cards, and footer.
+A front-end Amazon homepage clone developed using **HTML5 and CSS3**. This project recreates the basic design and layout of the Amazon shopping website.
 
-## 🌐 Live Demo
+## 📌 About the Project
 
-The live demo is temporarily unavailable while I investigate a browser security warning.
-
-## 📂 GitHub Repository
-
-**[View Source Code](https://github.com/ennasreejareddy/amazon)**
+The Amazon Clone is a front-end web development project created to practice HTML and CSS concepts. It includes an Amazon-style navigation bar, search section, hero banner, product category cards and footer.
 
 ## ✨ Features
 
-- **Navigation Bar:** Amazon-style logo, delivery location, search area, account section, returns, and cart.
-- **Category Navigation:** A secondary navigation panel for browsing categories.
-- **Hero Banner:** A large promotional banner on the homepage.
-- **Product Categories:** Eight shopping category cards with images.
-- **Footer Section:** A multi-section footer inspired by Amazon's layout.
-- **Responsive Styling:** Flexbox-based layout with CSS styling.
-- **Icons:** Font Awesome icons for a familiar shopping interface.
+- Amazon-style navigation bar
+- Delivery location section
+- Search bar with category selection
+- Account and Returns sections
+- Shopping cart section
+- Navigation panel with shopping options
+- Hero banner with background image
+- Eight product category cards
+- Footer with multiple information sections
+- Hover effects on navigation elements and links
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- Flexbox
-- Font Awesome
-- Git and GitHub
-- GitHub Pages
+- **HTML5** – Webpage structure
+- **CSS3** – Styling and layouts
+- **Font Awesome** – Icons
+- **Visual Studio Code** – Development environment
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
-amazon/
+AmazonClone/
+│
 ├── index.html
 ├── style.css
+│
 ├── amazon_logo.png
 ├── hero_image.png
 ├── box1.png
@@ -45,58 +44,42 @@ amazon/
 ├── box6.png
 ├── box7.png
 ├── box8.png
+│
 └── README.md
 ```
 
-## 🚀 Run the Project Locally
+## 🚀 How to Run the Project
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/ennasreejareddy/amazon.git
-   ```
-
-2. Open the project folder:
+1. Clone this repository:
 
    ```bash
-   cd amazon
+   git clone https://github.com/ennasreejareddy/AmazonClone.git
    ```
 
-3. Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
+2. Open the project folder in Visual Studio Code.
 
-## 📸 Preview
+3. Open `index.html`.
 
-Visit the live demo to explore the homepage design:
+4. Right-click and select **Open with Live Server**.
 
-**[Amazon Clone — Live Website](https://ennasreejareddy.github.io/amazon/)**
+5. The Amazon Clone homepage will open in your browser.
 
-## 🎯 Project Objective
+## 📚 Concepts Learned
 
-The objective of this project is to practice front-end web development by recreating a familiar e-commerce homepage and applying HTML structure, CSS styling, layouts, images, and icons.
-
-## 📚 Learning Outcomes
-
-- Structuring webpages with HTML.
-- Styling elements using CSS.
-- Building layouts using Flexbox.
-- Organizing and linking image assets.
-- Publishing a static website with GitHub Pages.
-- Managing project files with Git and GitHub.
-
-## 🔮 Future Improvements
-
-- Make the layout fully responsive for mobile, tablet, and desktop screens.
-- Add functional search and category filtering.
-- Implement product detail pages.
-- Add a working shopping cart using JavaScript.
-- Improve accessibility and keyboard navigation.
+- HTML page structure
+- CSS selectors and properties
+- Flexbox layouts
+- Background images
+- Margin and padding
+- Hover effects
+- CSS positioning and alignment
 
 ## 👩‍💻 Author
 
-**GitHub:** [@ennasreejareddy](https://github.com/ennasreejareddy)
+**Enna Sreeja Reddy**
 
----
+GitHub: [ennasreejareddy](https://github.com/ennasreejareddy)
 
-## Disclaimer
+## 📄 Disclaimer
 
-This is an independent educational project created to practice HTML and CSS. It is not affiliated with or endorsed by Amazon. It does not provide actual shopping, payment, or account-login functionality.
+This project is created for educational and learning purposes only. It is not affiliated with or endorsed by Amazon.
